@@ -1223,5 +1223,12 @@
     "matchup": "SD vs LAD",
     "prob": 0.873,
     "result": null
+  },
+  {
+    "date": "2026-12-06",
+    "player": "Aaron Judge",
+    "matchup": "NYY vs TOR",
+    "prob": 0.878,
+    "result": null
   }
 ]
