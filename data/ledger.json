@@ -1230,5 +1230,12 @@
     "matchup": "NYY vs TOR",
     "prob": 0.878,
     "result": null
+  },
+  {
+    "date": "2026-12-07",
+    "player": "Steven Kwan",
+    "matchup": "CLE vs KC",
+    "prob": 0.84,
+    "result": null
   }
 ]
