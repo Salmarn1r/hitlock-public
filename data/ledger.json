@@ -1237,5 +1237,12 @@
     "matchup": "CLE vs KC",
     "prob": 0.84,
     "result": null
+  },
+  {
+    "date": "2026-12-08",
+    "player": "Steven Kwan",
+    "matchup": "CLE vs KC",
+    "prob": 0.879,
+    "result": null
   }
 ]
