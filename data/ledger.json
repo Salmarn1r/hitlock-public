@@ -1321,5 +1321,12 @@
     "matchup": "NYY vs TOR",
     "prob": 0.871,
     "result": null
+  },
+  {
+    "date": "2026-12-20",
+    "player": "William Contreras",
+    "matchup": "MIL vs CHC",
+    "prob": 0.878,
+    "result": null
   }
 ]
