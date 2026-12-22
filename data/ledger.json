@@ -1328,5 +1328,12 @@
     "matchup": "MIL vs CHC",
     "prob": 0.878,
     "result": null
+  },
+  {
+    "date": "2026-12-22",
+    "player": "Gunnar Henderson",
+    "matchup": "BAL vs TB",
+    "prob": 0.866,
+    "result": null
   }
 ]
