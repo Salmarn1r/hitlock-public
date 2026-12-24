@@ -1342,5 +1342,12 @@
     "matchup": "TEX vs HOU",
     "prob": 0.876,
     "result": null
+  },
+  {
+    "date": "2026-12-24",
+    "player": "Aaron Judge",
+    "matchup": "NYY vs TOR",
+    "prob": 0.877,
+    "result": null
   }
 ]
