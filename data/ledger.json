@@ -1363,5 +1363,12 @@
     "matchup": "SD vs LAD",
     "prob": 0.879,
     "result": null
+  },
+  {
+    "date": "2026-12-27",
+    "player": "Luis Arraez",
+    "matchup": "SD vs LAD",
+    "prob": 0.88,
+    "result": null
   }
 ]
