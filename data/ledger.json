@@ -1384,5 +1384,12 @@
     "matchup": "TOR vs NYY",
     "prob": 0.862,
     "result": null
+  },
+  {
+    "date": "2026-12-31",
+    "player": "Vlad Guerrero Jr.",
+    "matchup": "TOR vs NYY",
+    "prob": 0.873,
+    "result": null
   }
 ]
