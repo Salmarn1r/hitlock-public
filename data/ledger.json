@@ -1391,5 +1391,12 @@
     "matchup": "TOR vs NYY",
     "prob": 0.873,
     "result": null
+  },
+  {
+    "date": "2027-01-01",
+    "player": "Bobby Witt Jr.",
+    "matchup": "KC vs CLE",
+    "prob": 0.865,
+    "result": null
   }
 ]
